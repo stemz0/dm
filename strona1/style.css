@@ -1,0 +1,42 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    text-align: center;
+}
+
+h1{
+    margin: 0;
+    padding-top: 15px;  
+}
+
+header > div{
+    border: 1px solid black;
+    width: 100%;
+    height: 100px;
+    background-color: lightgray;
+    margin: 0;
+    padding: 0;
+
+}
+
+section > div{
+    border: 1px solid black;
+    width: 100%;
+    height: fit-content;
+    
+    margin: 0;
+    padding: 0px 10px 0px 10px;
+}
+
+.box1{
+    height: fit-content;
+    background-color: lightblue;
+}
+
+.box2{
+    height: fit-content;
+    background-color: rgb(173, 205, 216);
+}
